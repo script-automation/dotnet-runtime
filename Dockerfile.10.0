@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS base
+FROM mcr.microsoft.com/dotnet/aspnet:10.0-resolute AS base
 
 ENV ASPNETCORE_HTTP_PORTS=8080 \
     ASPNETCORE_HTTPS_PORTS=8443 \
